@@ -1,0 +1,115 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+:root {
+--primary-color: #fc4692;
+--secondary-color: #92dfe9;
+--background-color: #cbf3fd;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    color: rgb(78, 77, 77);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: rgb(197, 204, 230);
+}
+
+.logo {
+display: flex;
+align-items: center;
+    
+}
+.logo h2 {
+    font-size: 30px;
+    color:#312f2f;
+}
+.logo h2 span {
+    color:#312f2f;
+}
+.logo ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+    .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    }
+    .hero img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        margin-bottom: 20px;
+    }
+    .hero-content {
+        margin: 30px;
+    }
+    .hero-text {
+        font-size: 24px;
+        color:#312f2f;
+    }
+    .social-links {
+        margin-top: 20px;
+        font-size: 30px;
+    }
+
+    .experiencia {
+        background-color: #f19fc1;
+    }
+     .experiencia h2 {
+        display: flex;
+        justify-content: center;
+     }
+     .experiencia img {
+        display: flex;
+        justify-content: center !important;
+        width: 200px;
+        height: 200px;
+     }
+     .timeline {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin: 50px;
+     }
+     .proyectos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+     }
+     .proyectos h2 {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+     }
+        
+     .proyectos-card {
+        background-color: aquamarine;
+
+     }
+     .proyectos-card img {
+        width: 400px;
+        height: 300px;
+        border-radius: 20px;
+     }
+     .footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        background-color: black;
+        color: rgb(235, 235, 235);
+     }
+
